@@ -1,0 +1,6 @@
+{
+  "name": "Deutsch Master",
+  "description": "Plateforme complète et interactive pour apprendre l'allemand du niveau A0 (grand débutant) jusqu'au niveau B2 selon le cadre CECRL, avec explications en français et en derja tunisienne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

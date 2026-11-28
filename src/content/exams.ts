@@ -1,0 +1,363 @@
+import type { MockExamDefinition } from '../types/content';
+
+export const MOCK_EXAMS: MockExamDefinition[] = [
+  {
+    id: 'exam-a0',
+    level: 'A0',
+    titleFr: 'Bilan Fondations A0',
+    descriptionFr: 'Validation des sons, nombres, salutations et phrases simples (A0).',
+    durationMinutes: 12,
+    passScore: 75,
+    readingPassageDe:
+      'Hallo! Ich heiße Omar und bin einundzwanzig Jahre alt. Ich komme aus Sfax und wohne jetzt in Berlin. Meine Straße heißt Goethestraße.',
+    readingPassageFr:
+      'Salut ! Je m’appelle Omar et j’ai vingt et un ans. Je viens de Sfax et j’habite maintenant à Berlin. Ma rue s’appelle Goethestraße.',
+    readingQuestions: [
+      {
+        id: 'exm-a0-r1',
+        type: 'reading',
+        topicTag: 'nombres',
+        promptFr: 'Quel âge a Omar ?',
+        passageDe: 'Ich bin einundzwanzig Jahre alt.',
+        passageFr: 'J’ai vingt et un ans.',
+        options: ['21 ans', '12 ans', '31 ans'],
+        answerIndex: 0,
+        explanationFr: 'einundzwanzig = 1 + 20 = 21.',
+        difficulty: 1,
+        level: 'A0',
+      },
+      {
+        id: 'exm-a0-r2',
+        type: 'reading',
+        topicTag: 'presentation',
+        promptFr: 'Où habite Omar actuellement ?',
+        passageDe: 'Ich komme aus Sfax und wohne jetzt in Berlin.',
+        passageFr: 'Je viens de Sfax et j’habite maintenant à Berlin.',
+        options: ['À Berlin', 'À Sfax', 'À Munich'],
+        answerIndex: 0,
+        explanationFr: '« wohne jetzt in Berlin » = j’habite maintenant à Berlin.',
+        difficulty: 1,
+        level: 'A0',
+      },
+    ],
+    listeningTranscriptDe: 'Guten Morgen! Mein Name ist Lea. Ich trinke Wasser und fahre mit dem Zug.',
+    listeningTranscriptFr: 'Bonjour ! Mon nom est Lea. Je bois de l’eau et je voyage en train.',
+    listeningQuestions: [
+      {
+        id: 'exm-a0-l1',
+        type: 'listening',
+        topicTag: 'ecoute',
+        promptFr: 'Que boit Lea ?',
+        audioTextDe: 'Guten Morgen! Mein Name ist Lea. Ich trinke Wasser.',
+        mode: 'comprehension',
+        options: ['De l’eau', 'Du café', 'Du thé'],
+        answerIndex: 0,
+        explanationFr: '« Ich trinke Wasser. » = Je bois de l’eau.',
+        difficulty: 1,
+        level: 'A0',
+      },
+    ],
+    writingTask: {
+      promptFr: 'Écrivez 3 phrases pour vous présenter (prénom, âge en lettres, ville).',
+      minWords: 12,
+      rubricFr: [
+        'Prénom indiqué avec Ich heiße / Ich bin.',
+        'Nombre correct et verbe en 2e position.',
+        'Majuscule sur les noms propres et communs (Jahre).',
+      ],
+      modelDe: 'Hallo, ich heiße Lina. Ich bin zwanzig Jahre alt. Ich wohne in Tunis.',
+    },
+    speakingTask: {
+      promptFr: 'Prononcez à voix haute votre présentation et saluez poliment.',
+      usefulPhrasesDe: [
+        { de: 'Guten Tag, ich heiße…', fr: 'Bonjour, je m’appelle…' },
+        { de: 'Ich komme aus…', fr: 'Je viens de…' },
+      ],
+      rubricFr: [
+        'J’ai bien prononcé ei=[aï], ie=[i] et w=[v].',
+        'J’ai articulé les consonnes finales.',
+      ],
+    },
+  },
+  {
+    id: 'exam-a1',
+    level: 'A1',
+    titleFr: 'Examen blanc CECRL A1',
+    descriptionFr: 'Épreuve complète inspirée du niveau A1 (Lesen, Hören, Schreiben, Sprechen).',
+    durationMinutes: 20,
+    passScore: 75,
+    readingPassageDe:
+      'Liebe Anna, am Samstag mache ich eine kleine Party in meiner Wohnung. Wir beginnen um halb acht. Kannst du bitte einen Salat mitbringen? Ich kaufe Brot und Getränke ein. Viele Grüße, Lukas.',
+    readingPassageFr:
+      'Chère Anna, samedi je fais une petite fête dans mon appartement. Nous commençons à 19h30. Peux-tu apporter une salade s’il te plaît ? J’achète du pain et des boissons. Amitiés, Lukas.',
+    readingQuestions: [
+      {
+        id: 'exm-a1-r1',
+        type: 'reading',
+        topicTag: 'heure',
+        promptFr: 'À quelle heure commence la fête ?',
+        passageDe: 'Wir beginnen um halb acht.',
+        passageFr: 'Nous commençons à 19h30.',
+        options: ['19h30', '20h30', '19h15'],
+        answerIndex: 0,
+        explanationFr: 'halb acht le soir = 19h30.',
+        difficulty: 1,
+        level: 'A1',
+      },
+      {
+        id: 'exm-a1-r2',
+        type: 'reading',
+        topicTag: 'akkusativ',
+        promptFr: 'Que doit apporter Anna ?',
+        passageDe: 'Kannst du bitte einen Salat mitbringen?',
+        passageFr: 'Peux-tu apporter une salade s’il te plaît ?',
+        options: ['Une salade', 'Du pain', 'Des boissons'],
+        answerIndex: 0,
+        explanationFr: 'Lukas demande à Anna d’apporter « einen Salat ».',
+        difficulty: 1,
+        level: 'A1',
+      },
+    ],
+    listeningTranscriptDe: 'Entschuldigung, wann fährt der nächste Bus zum Bahnhof? — Um acht Uhr fünfzehn.',
+    listeningTranscriptFr: 'Excusez-moi, quand part le prochain bus pour la gare ? — À 8h15.',
+    listeningQuestions: [
+      {
+        id: 'exm-a1-l1',
+        type: 'listening',
+        topicTag: 'ecoute',
+        promptFr: 'À quelle heure part le bus pour la gare ?',
+        audioTextDe: 'Wann fährt der nächste Bus zum Bahnhof? Um acht Uhr fünfzehn.',
+        mode: 'comprehension',
+        options: ['À 8h15', 'À 8h50', 'À 9h15'],
+        answerIndex: 0,
+        explanationFr: 'acht Uhr fünfzehn = 8h15.',
+        difficulty: 1,
+        level: 'A1',
+      },
+    ],
+    writingTask: {
+      promptFr: 'Répondez à une invitation d’un ami : acceptez, dites à quelle heure vous arrivez et ce que vous apportez.',
+      minWords: 20,
+      rubricFr: [
+        'Formule d’ouverture et de politesse finale.',
+        'Heure introduite par « um ».',
+        'Objet apporté correctement mis à l’Akkusativ (ex. einen Kuchen).',
+      ],
+      modelDe: 'Hallo Lukas, danke für die Einladung! Ich komme gern um halb acht und bringe einen Kuchen mit. Bis Samstag, Anna.',
+    },
+    speakingTask: {
+      promptFr: 'Commandez un café et demandez l’heure au guichet.',
+      usefulPhrasesDe: [
+        { de: 'Ich möchte bitte einen Kaffee.', fr: 'Je voudrais un café, s’il vous plaît.' },
+        { de: 'Wie spät ist es, bitte?', fr: 'Quelle heure est-il, s’il vous plaît ?' },
+      ],
+      rubricFr: [
+        'J’ai utilisé « bitte » et « danke ».',
+        'J’ai employé « einen Kaffee » à l’Akkusativ.',
+      ],
+    },
+  },
+  {
+    id: 'exam-a2',
+    level: 'A2',
+    titleFr: 'Examen blanc CECRL A2',
+    descriptionFr: 'Évaluation Perfekt, Dativ, comparatif et subordonnées A2.',
+    durationMinutes: 25,
+    passScore: 75,
+    readingPassageDe:
+      'Gestern ist unsere Klasse nach Köln gefahren. Obwohl es am Morgen geregnet hat, war der Ausflug schöner als letztes Jahr. Danach haben wir in einem Café gesessen.',
+    readingPassageFr:
+      'Hier, notre classe est allée à Cologne. Bien qu’il ait plu le matin, l’excursion était plus belle que l’an dernier. Ensuite nous nous sommes assis dans un café.',
+    readingQuestions: [
+      {
+        id: 'exm-a2-r1',
+        type: 'reading',
+        topicTag: 'comparatif',
+        promptFr: 'Comment était l’excursion par rapport à l’année précédente ?',
+        passageDe: 'Der Ausflug war schöner als letztes Jahr.',
+        passageFr: 'L’excursion était plus belle que l’an dernier.',
+        options: ['Plus belle que l’an dernier', 'Moins intéressante', 'Annulée à cause de la pluie'],
+        answerIndex: 0,
+        explanationFr: 'schöner als = plus belle que.',
+        difficulty: 2,
+        level: 'A2',
+      },
+    ],
+    listeningTranscriptDe: 'Ich bin letzte Woche krank gewesen, deshalb konnte ich nicht zur Arbeit gehen.',
+    listeningTranscriptFr: 'J’ai été malade la semaine dernière, c’est pourquoi je n’ai pas pu aller au travail.',
+    listeningQuestions: [
+      {
+        id: 'exm-a2-l1',
+        type: 'listening',
+        topicTag: 'connecteurs',
+        promptFr: 'Pourquoi la personne n’est-elle pas allée travailler ?',
+        audioTextDe: 'Ich bin letzte Woche krank gewesen, deshalb konnte ich nicht zur Arbeit gehen.',
+        mode: 'comprehension',
+        options: ['Parce qu’elle était malade', 'Parce qu’elle était en vacances', 'Parce que le train avait du retard'],
+        answerIndex: 0,
+        explanationFr: '« krank gewesen » = été malade.',
+        difficulty: 1,
+        level: 'A2',
+      },
+    ],
+    writingTask: {
+      promptFr: 'Racontez votre week-end dernier au Perfekt (au moins 25 mots, avec weil ou deshalb).',
+      minWords: 25,
+      rubricFr: [
+        'Au moins deux verbes au Perfekt (avec haben et sein).',
+        'Présence d’un connecteur (weil, dass ou deshalb).',
+        'Accord correct au Dativ après mit / in.',
+      ],
+      modelDe: 'Am Wochenende bin ich mit Freunden ins Kino gegangen, weil wir einen neuen Film sehen wollten. Danach haben wir zusammen Pizza gegessen.',
+    },
+    speakingTask: {
+      promptFr: 'Comparez deux villes que vous connaissez et justifiez votre préférence.',
+      usefulPhrasesDe: [
+        { de: '… ist größer als …, aber … ist ruhiger.', fr: '… est plus grande que …, mais … est plus calme.' },
+        { de: 'Mir gefällt … am besten, weil…', fr: 'C’est … qui me plaît le plus parce que…' },
+      ],
+      rubricFr: [
+        'J’ai utilisé un comparatif avec « als ».',
+        'J’ai rejeté le verbe à la fin après « weil ».',
+      ],
+    },
+  },
+  {
+    id: 'exam-b1',
+    level: 'B1',
+    titleFr: 'Examen blanc CECRL B1',
+    descriptionFr: 'Épreuve B1 : Passiv, Relativsätze, Konjunktiv II, um…zu.',
+    durationMinutes: 30,
+    passScore: 75,
+    readingPassageDe:
+      'In vielen Städten werden immer mehr Fahrradwege gebaut, um den Autoverkehr zu reduzieren. Wer ein Fahrrad nutzt, spart Geld und tut etwas für die Gesundheit, obwohl das Wetter nicht immer perfekt ist.',
+    readingPassageFr:
+      'Dans beaucoup de villes, de plus en plus de pistes cyclables sont construites pour réduire le trafic automobile. Celui qui utilise un vélo économise de l’argent et agit pour sa santé, bien que la météo ne soit pas toujours parfaite.',
+    readingQuestions: [
+      {
+        id: 'exm-b1-r1',
+        type: 'reading',
+        topicTag: 'passiv',
+        promptFr: 'Dans quel but construit-on davantage de pistes cyclables ?',
+        passageDe: '…werden immer mehr Fahrradwege gebaut, um den Autoverkehr zu reduzieren.',
+        passageFr: '…de plus en plus de pistes cyclables sont construites pour réduire le trafic automobile.',
+        options: ['Pour réduire le trafic automobile', 'Pour augmenter le prix des bus', 'Pour fermer les gares'],
+        answerIndex: 0,
+        explanationFr: '« um den Autoverkehr zu reduzieren » exprime le but.',
+        difficulty: 2,
+        level: 'B1',
+      },
+    ],
+    listeningTranscriptDe: 'Wenn ich mehr Zeit hätte, würde ich ehrenamtlich in einem Umweltprojekt arbeiten.',
+    listeningTranscriptFr: 'Si j’avais plus de temps, je travaillerais bénévolement dans un projet environnemental.',
+    listeningQuestions: [
+      {
+        id: 'exm-b1-l1',
+        type: 'listening',
+        topicTag: 'konjunktiv2',
+        promptFr: 'Que ferait la personne si elle avait plus de temps ?',
+        audioTextDe: 'Wenn ich mehr Zeit hätte, würde ich in einem Umweltprojekt arbeiten.',
+        mode: 'comprehension',
+        options: ['Travailler dans un projet environnemental', 'Partir en croisière', 'Changer d’université'],
+        answerIndex: 0,
+        explanationFr: 'Konjunktiv II irréel : « würde … in einem Umweltprojekt arbeiten ».',
+        difficulty: 2,
+        level: 'B1',
+      },
+    ],
+    writingTask: {
+      promptFr: 'Donnez votre avis sur l’apprentissage des langues en ligne (35 mots min., avec obwohl et um…zu).',
+      minWords: 35,
+      rubricFr: [
+        'Structure claire (introduction, nuance, conclusion).',
+        'Utilisation exacte de obwohl + verbe final et um…zu.',
+        'Au moins un adjectif décliné correctement.',
+      ],
+      modelDe: 'Obwohl das Online-Lernen viel Disziplin erfordert, nutze ich digitale Kurse gern, um flexibel zu bleiben und neue Vokabeln täglich zu wiederholen.',
+    },
+    speakingTask: {
+      promptFr: 'Formulez une proposition polie pour organiser un projet d’équipe au Konjunktiv II.',
+      usefulPhrasesDe: [
+        { de: 'Wir könnten uns am Montag treffen.', fr: 'Nous pourrions nous retrouver lundi.' },
+        { de: 'Es wäre sinnvoll, wenn wir…', fr: 'Il serait judicieux que nous…' },
+      ],
+      rubricFr: [
+        'J’ai utilisé « könnte / wäre / würde ».',
+        'J’ai donné une raison claire.',
+      ],
+    },
+  },
+  {
+    id: 'exam-b2',
+    level: 'B2',
+    titleFr: 'Examen blanc CECRL B2',
+    descriptionFr: 'Épreuve finale B2 : Konjunktiv I, connecteurs doubles, argumentation.',
+    durationMinutes: 35,
+    passScore: 75,
+    readingPassageDe:
+      'Eine aktuelle Studie zeigt, dass digitale Kompetenzen auf dem Arbeitsmarkt unverzichtbar geworden seien. Je besser Fachkräfte sich weiterbilden, desto größer seien ihre Chancen auf anspruchsvolle Positionen. Dennoch warnen Experten vor übermäßiger Bildschirmzeit.',
+    readingPassageFr:
+      'Une étude récente montre que les compétences numériques sont devenues indispensables sur le marché du travail. Plus les spécialistes se forment, plus leurs chances d’accéder à des postes exigeants augmentent. Néanmoins, les experts mettent en garde contre un temps d’écran excessif.',
+    readingQuestions: [
+      {
+        id: 'exm-b2-r1',
+        type: 'reading',
+        topicTag: 'doppelkonnektoren',
+        promptFr: 'Quelle relation logique exprime « Je besser …, desto größer … » ?',
+        passageDe: 'Je besser Fachkräfte sich weiterbilden, desto größer seien ihre Chancen…',
+        passageFr: 'Plus les spécialistes se forment, plus leurs chances augmentent…',
+        options: ['Une proportionnalité directe (plus… plus…)', 'Une opposition stricte', 'Une antériorité passée'],
+        answerIndex: 0,
+        explanationFr: 'je … desto exprime la progression proportionnelle.',
+        difficulty: 2,
+        level: 'B2',
+      },
+    ],
+    listeningTranscriptDe:
+      'Aufgrund der steigenden Lebenshaltungskosten fordern viele Studierende bezahlbaren Wohnraum in den Großstädten.',
+    listeningTranscriptFr:
+      'En raison de la hausse du coût de la vie, de nombreux étudiants réclament des logements abordables dans les grandes villes.',
+    listeningQuestions: [
+      {
+        id: 'exm-b2-l1',
+        type: 'listening',
+        topicTag: 'nominalisierung',
+        promptFr: 'Quelle est la cause de la revendication des étudiants ?',
+        audioTextDe: 'Aufgrund der steigenden Lebenshaltungskosten fordern viele Studierende bezahlbaren Wohnraum.',
+        mode: 'comprehension',
+        options: [
+          'La hausse du coût de la vie',
+          'La fermeture des bibliothèques',
+          'Le manque de transports nocturnes',
+        ],
+        answerIndex: 0,
+        explanationFr: '« Aufgrund der steigenden Lebenshaltungskosten » = En raison de la hausse du coût de la vie.',
+        difficulty: 2,
+        level: 'B2',
+      },
+    ],
+    writingTask: {
+      promptFr:
+        'Rédigez une prise de position structurée (45 mots min.) sur le télétravail avec zwar…aber, einerseits…andererseits et une formule de conclusion.',
+      minWords: 45,
+      rubricFr: [
+        'Registre soutenu (Meiner Ansicht nach, Zusammenfassend lässt sich sagen).',
+        'Connecteurs doubles correctement construits (zwar…aber, je…desto).',
+        'Syntaxe maîtrisée dans les subordonnées et groupes nominaux.',
+      ],
+      modelDe:
+        'Meiner Ansicht nach bietet Homeoffice zwar große Flexibilität, aber es erschwert manchmal den spontanen Austausch im Team. Einerseits sparen Beschäftigte Pendelzeit, andererseits verschwimmen die Grenzen zwischen Beruf und Privatleben. Zusammenfassend lässt sich sagen, dass ein hybrides Modell die beste Lösung darstellt.',
+    },
+    speakingTask: {
+      promptFr: 'Présentez brièvement votre point de vue sur la transition écologique (Pour / Contre / Conclusion).',
+      usefulPhrasesDe: [
+        { de: 'Es lässt sich feststellen, dass…', fr: 'On peut constater que…' },
+        { de: 'Entscheidend ist vor allem, dass…', fr: 'Ce qui est décisif avant tout, c’est que…' },
+      ],
+      rubricFr: [
+        'J’ai structuré mon propos avec deux arguments contrastés et une conclusion.',
+        'J’ai utilisé au moins une tournure B2 (sich lassen / je…desto).',
+      ],
+    },
+  },
+];
